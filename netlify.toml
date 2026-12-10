@@ -1,0 +1,4 @@
+[build]
+  command = "mkdir -p public/admin public/irregular-verbs netlify/functions && cp home.html public/index.html && cp admin.html public/admin/index.html && cp verbs.html public/irregular-verbs/index.html && cp style.css logo.png public/ && cp app.mjs netlify/functions/"
+  publish = "public"
+  functions = "netlify/functions"

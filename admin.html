@@ -1,0 +1,7 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Itsme Studio</title><link rel="stylesheet" href="/style.css"></head><body><main><div class="q"><h1>관리자 기기 등록</h1><form id="form"><p class="hint">비밀번호를 입력하고 Enter를 누르세요.</p><input type="password" id="p" aria-label="비밀번호" autocomplete="current-password" required></form><p class="hint" id="m" role="status"></p></div></main>
+<footer><img src="/logo.png" alt="Itsme Studio"></footer>
+<script>
+form.onsubmit=async e=>{e.preventDefault();m.textContent="확인하는 중이에요.";
+try{const r=await fetch("/api/login",{method:"POST",body:p.value});if(r.ok)location.replace("/");else m.textContent=await r.text()}
+catch(x){m.textContent="연결하지 못했어요. 다시 시도해 주세요."}};
+</script></body></html>
